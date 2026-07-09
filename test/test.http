@@ -1,0 +1,15 @@
+GET http://localhost:3000/project-types
+
+###
+
+GET http://localhost:3000/project-types/1
+
+###
+POST http://localhost:3000/project-types
+Content-Type: application/json
+
+{
+    "name": "poultry"
+}
+
+
